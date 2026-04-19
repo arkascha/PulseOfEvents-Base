@@ -6,9 +6,12 @@ plugins {
 group = "org.rustygnome.pulse"
 version = "0.1.0-SNAPSHOT"
 
-allprojects {
-    repositories {
-        mavenCentral()
+// Only configure repositories when building standalone (not as submodule)
+if (rootProject.name == "pulse-base") {
+    allprojects {
+        repositories {
+            mavenCentral()
+        }
     }
 }
 
