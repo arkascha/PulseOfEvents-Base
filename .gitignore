@@ -10,6 +10,9 @@ build/
 .idea/jarRepositories.xml
 .idea/compiler.xml
 .idea/libraries/
+.idea/shelf/
+.idea/usage/statistics.xml
+.idea/workspace.xml
 *.iws
 *.iml
 *.ipr
