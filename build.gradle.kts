@@ -1,6 +1,6 @@
 plugins {
-    kotlin("jvm") version "2.1.21" apply false
-    id("org.jetbrains.kotlin.plugin.spring") version "2.1.21" apply false
+    kotlin("jvm") version "2.3.0" apply false
+    id("org.jetbrains.kotlin.plugin.spring") version "2.3.0" apply false
 }
 
 group = "org.rustygnome.pulse"
